@@ -32,24 +32,22 @@ to one machine.
 
 ## Install on another Hermes
 
-1. Copy this directory into the target install's plugins folder:
+**Recommended — install from GitHub** (published at `AndreDon0/qwen4-effort-modes`):
 
-   ```bash
-   cp -r qwen4-effort-modes ~/.hermes/plugins/
-   ```
+```bash
+hermes plugins install AndreDon0/qwen4-effort-modes
+```
 
-2. Enable it:
+It clones into `~/.hermes/plugins/`; confirm the enable prompt (or pass `--enable`),
+then check `hermes plugins show qwen4-effort-modes` → `Status: enabled`. A public repo
+clones without any GitHub login on the target machine.
 
-   ```bash
-   hermes plugins enable qwen4-effort-modes
-   ```
+**Alternative — copy the folder manually:**
 
-3. Confirm:
-
-   ```bash
-   hermes plugins show qwen4-effort-modes   # Status: enabled
-   hermes plugins validate ~/.hermes/plugins/qwen4-effort-modes
-   ```
+```bash
+cp -r qwen4-effort-modes ~/.hermes/plugins/
+hermes plugins enable qwen4-effort-modes
+```
 
 Then select `max` or `ultra` reasoning effort on a Qwen4-35B model. It activates
 automatically for matching models; no per-session setup.
