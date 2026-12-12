@@ -1,0 +1,7 @@
+name: qwen4-effort-modes
+version: 1.0.0
+description: "Give Qwen4-35B-A3B's `max` and `ultra` reasoning-effort labels real behaviour. max -> xhigh plus a rigorous-reasoning block appended to the system prompt. ultra -> 4 independent sub-agents at high, then 1 xhigh call that critiques, verifies and merges them. Scoped to Qwen4-35B (basic + abliterated); every other model/effort passes through untouched."
+author: "local"
+provides_middleware:
+  - llm_request
+  - llm_execution
